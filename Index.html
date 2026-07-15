@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Allta Wargames | Coming Soon</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #1a1e21; 
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        body::before {
+            content: '';
+            position: absolute;
+            bottom: -10%;
+            left: -10%;
+            width: 50%;
+            height: 60%;
+            background: radial-gradient(circle, rgba(0, 168, 150, 0.08) 0%, transparent 70%);
+            filter: blur(50px);
+            pointer-events: none;
+        }
+
+        .container {
+            text-align: center;
+            max-width: 600px;
+            width: 100%;
+            z-index: 10;
+        }
+
+        .logo-placeholder {
+            width: 120px;
+            height: 120px;
+            margin: 0 auto 30px auto;
+            border: 3px solid #00a896; 
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 0 20px rgba(0, 168, 150, 0.2);
+        }
+
+        .logo-icon {
+            width: 0;
+            height: 0;
+            border-left: 25px solid transparent;
+            border-right: 25px solid transparent;
+            border-bottom: 45px solid #ffffff;
+            position: relative;
+        }
+        
+        .logo-icon::after {
+            content: '';
+            position: absolute;
+            top: 15px;
+            left: -15px;
+            width: 0;
+            height: 0;
+            border-left: 15px solid transparent;
+            border-right: 15px solid transparent;
+            border-bottom: 30px solid #1a1e21;
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+            color: #ffffff;
+        }
+
+        .subtitle {
+            color: #00a896; 
+            font-size: 1.1rem;
+            font-weight: 600;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            margin-bottom: 25px;
+        }
+
+        .description {
+            color: #a0aab2;
+            font-size: 1rem;
+            line-height: 1.6;
+            margin-bottom: 40px;
+            font-weight: 400;
+        }
+
+        .signup-form {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            width: 100%;
+            max-width: 450px;
+            margin: 0 auto;
+        }
+
+        @media (min-width: 480px) {
+            .signup-form {
+                flex-direction: row;
+                gap: 0;
+                background-color: #252a2e;
+                padding: 6px;
+                border-radius: 8px;
+                border: 1px solid #383f45;
+            }
+        }
+
+        .email-input {
+            width: 100%;
+            padding: 14px 20px;
+            background-color: #252a2e;
+            border: 1px solid #383f45;
+            color: #ffffff;
+            font-size: 1rem;
+            border-radius: 6px;
+            outline: none;
+            transition: border-color 0.2s ease;
+        }
+
+        @media (min-width: 480px) {
+            .email-input {
+                border: none;
+                background-color: transparent;
+            }
+        }
+
+        .email-input:focus {
+            border-color: #00a896;
+        }
+
+        .submit-btn {
+            background-color: #00a896;
+            color: #1a1e21;
+            font-weight: 700;
+            font-size: 0.95rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            border: none;
+            padding: 14px 28px;
+            border-radius: 6px;
+            cursor: pointer;
+            white-space: nowrap;
+            transition: background-color 0.2s ease, transform 0.1s ease;
+        }
+
+        .submit-btn:hover {
+            background-color: #02c4af;
+        }
+
+        .submit-btn:active {
+            transform: scale(0.98);
+        }
+
+        .footer-tag {
+            margin-top: 50px;
+            font-size: 0.8rem;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: #53606a;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="logo-placeholder">
+            <div class="logo-icon"></div>
+        </div>
+
+        <h1>Allta Wargames</h1>
+        <div class="subtitle">Terrain & Miniatures</div>
+        <p class="description">We are currently setting up our manufacturing workshop and digital storefront on the rugged coast of Ireland. Sign up below to get early access when our first wave of resin battlegrounds drops.</p>
+
+        <!-- Netlify Optimized Form -->
+        <form class="signup-form" name="wargames-launch-subscribers" method="POST" data-netlify="true">
+            <input type="email" name="email" class="email-input" placeholder="Enter your email address" required aria-label="Email address">
+            <button type="submit" class="submit-btn">Deploy Notification</button>
+        </form>
+
+        <div class="footer-tag">Crafted on the Wild Atlantic Way</div>
+    </div>
+
+</body>
+</html>
